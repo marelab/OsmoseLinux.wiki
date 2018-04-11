@@ -1,6 +1,9 @@
 **!Achtung!**
 **Bei der Steuerung handelt es sich um ein kritische Komponente, da im Fehlerfalle ggf. Wohnung unter Wasser gesetzt werden kann oder in einem Meerwasser Aquarium zur kritischen Verschiebung der Dichte führen kann. Daher bitte das Kapitel Sensoren und Schutzmechanismen durchlesen!!!**
 
+### Was kann & macht osmoselinux
+OsmoseLinux besteht aus zwei Komponenten einem Server mit integriertem HTTP & Websocket Server und einer HTML WebGui. Die Server Anwendung überwacht permament die drei Sensoren die benötigt werden. Aufgrund dieser Sensor Daten werden zwei Prozesse gesteuert, einmal die Osmoseanlage um Osmose Wasser zu produzieren und zum anderen der Refill Vorgang der Wasser aus dem Osmose Tank in das Aquarium pumpt.   
+
 ### Sensoren
 Prinzipiell lassen sich alle Arten von Sensoren zur Wasserstandserkennung verwenden die einen 5V Ausgang anbieten. Im Gegensatz zu den billiegen Versionen der kommerziellen Hersteller die einen einfachen Schwimmschalter einsetzten haben wir einen eigenen preisgünstigen Infrarot Sensor entworfen. 
 
@@ -15,6 +18,6 @@ Industrielle kapazitive Sensoren sind hervorragend geeignet bei Wandstärken bis
 Industrielle Schwimmschalter sind prinzipell geeignet. Der Nachteil beteht meist im hohen Preis und der Größe der Bauform.
 
 ## Was ist mit Infrarot (IR) Sensoren.
-Diese werden im Wasser angebracht und dektieren optisch durch unterschiedliche Lichtbrechung Wasser. Die Bauform ist meist klein. Bei Industriellen Sensoren sollte immer darauf geachtet werden das diese nicht nur Meerwasserfest sondern auch Lebensmittel verträglich sind. Das bedeutet Gehäuse und vorallem Kabelzuführung sollten aus Seewasser festem und Lebensmittel tauglichen Material sein. Nur so werden garantiert keine Kunstoff Weichmacher die eigentlich in allen billigen PVC Kabel vorhanden sind in das Becken induziert. Wir haben einen OpenSource IR Sensor Schaltung und Bauanleitung veröffentlicht incl. Material & Bezugsquellen.
+Diese werden im Wasser angebracht und dedektieren optisch durch unterschiedliche Lichtbrechung Wasser. Die Bauform ist meist klein. Bei Industriellen Sensoren sollte immer darauf geachtet werden das diese nicht nur Meerwasserfest sondern auch Lebensmittel verträglich sind. Das bedeutet Gehäuse und vorallem Kabelzuführung sollten aus Seewasser festem und Lebensmittel tauglichen Material sein. Nur so werden garantiert keine Kunstoff Weichmacher die eigentlich in allen billigen PVC Kabel vorhanden sind in das Becken induziert. Wir haben einen OpenSource IR Sensor Schaltung und Bauanleitung veröffentlicht incl. Material & Bezugsquellen.
  
 
