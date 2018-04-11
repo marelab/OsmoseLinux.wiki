@@ -5,7 +5,8 @@
 OsmoseLinux besteht aus zwei Komponenten einem Server mit integriertem HTTP & Websocket Server und einer HTML WebGui. Die Server Anwendung überwacht permament die drei Sensoren die benötigt werden. Aufgrund dieser Sensor Daten werden zwei Prozesse gesteuert, einmal die Osmoseanlage um Osmose Wasser zu produzieren und zum anderen der Refill Vorgang der Wasser aus dem Osmose Tank in das Aquarium pumpt. 
 1. Die Laufzeiten der Prozesse überwacht um ggf. Fehlfunktionen zu erkennen und die Anlage abzuschalten bevor ein Schaden entsteht.
 1. Statistiken über Refill & Osmoseproduktionszeiten werden erstellt und grafisch dargestellt.
-1. Sensoren können über Zeit Schwellwerte entprellt werden
+1. Sensoren können über Zeit Schwellwerte entprellt werden.
+1. Email benachrichtigung bei jedem durchgeführten Prozesse (Refill/Osmose)
 
 # Sensoren
 Prinzipiell lassen sich alle Arten von Sensoren zur Wasserstandserkennung verwenden die einen 5V Ausgang anbieten. Im Gegensatz zu den billiegen Versionen der kommerziellen Hersteller die einen einfachen Schwimmschalter einsetzten haben wir einen eigenen preisgünstigen Infrarot Sensor entworfen. 
